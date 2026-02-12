@@ -1,0 +1,1 @@
+<html>			<head><!LINK REL=STYLESHEET href="jefff.css" TYPE="text/css"><title>Photo Database - Copenhagen, Denmark</title></head><body bgcolor=white text=black><center>		[ <a href="../photodbs/photodb.html">Return to Photo Database Index</a> |     <a href="../current/index-homepage.html">Return to Site Top</a>    ]</center><p><hr>

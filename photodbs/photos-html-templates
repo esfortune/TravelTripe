@@ -1,0 +1,63 @@
+--------------------------
+first file   
+-----------------------------------------------------width----height---
+<a href="../photo-calls/2/zz.html"><img hspace=5 vspace=5  width=258 height=172 src="../photos/1/zz.jpg" alt="zz"></a>
+-----------------------------------
+second file
+-----------------------------------
+<html>	
+<head>
+<title>zz</title>
+</head>
+<body bgcolor=black text=black>
+<br><br><br><br>
+<center>
+<IMG  src="../photos/2/zz.jpg" align=center hspace=10 alt="zz.jpg">
+</center>
+<br><br><br><br> 
+<center>
+<table border cellpadding=2 bgcolor=white><tr><td>
+<a href="../photos/3/zz.html">Click here to see larger image, click "Back" on browser to return where you were</a>
+</td></tr></table>
+</center>
+<br> <br>
+<table border cellpadding=2 bgcolor=WHITE> <tr><td>
+<a href="mailto:jeff@traveltripe.com">
+<address>jeff@traveltripe.com</address></a>
+</TD></tr>
+<tr><td>
+<a href="../other/copyright.html">copyright 1998 jeff@traveltripe.com</a>   
+</td</tr></table>
+</body>
+</html>
+-----------------------------------
+third file
+-----------------------------------
+<html>	
+<head>
+<title> zz</title>
+</head>
+<body bgcolor=black text=white>
+<br><br><br><br>
+<center>
+<IMG  src="../photos/3/zz.jpg" align=center hspace=10 alt="zz.jpg">
+</center>
+<br><br><br><br>
+This image is available in color or greyscale as a very high resolution file in any format you desire, or as an  archival quality photographic print.  If interested, please e-mail your inquiry referencing the file name shown after the last / in the browser address.  FYI the cost will be a donation to:  
+<center><table border cellpadding=2 bgcolor=WHITE text=BLACK>
+<tr><td>
+<a href="/other/charity.html"> our favorite charity</a
+></td></tr></table></center>
+<br><br>
+Click "Back" on browser to return where you were
+<br> <br>
+<table border cellpadding=2 bgcolor=WHITE text=BLACK>
+<tr><td>
+<a href="mailto:jeff@traveltripe.com">
+<address>jeff@traveltripe.com</address></a>
+</TD></tr>
+<tr><td>
+<a href="../other/copyright.html">copyright 1998 jeff@traveltripe.com</a>   
+</td</tr></table>
+</body>
+</html>
